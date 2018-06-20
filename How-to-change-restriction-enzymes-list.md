@@ -1,0 +1,2 @@
+You may want to use different restriction enzymes for a double digestion or a cloning, or simply add and remove enzymes. 
+To do so, just open the 'enzymes.txt' file and add/remove enzymes. Do not forget to put **only** one enzyme per line and to avoid any empty line at the end of the file.
