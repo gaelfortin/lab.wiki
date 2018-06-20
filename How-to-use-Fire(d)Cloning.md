@@ -53,12 +53,12 @@ After providing the asked positions, the cloning analysis begins. Fire(d)Cloning
 ![Results cloning](http://oi66.tinypic.com/wtda9d.jpg)
 
 
-#One-enzyme cloning
+# One-enzyme cloning
 The results of the two-enzyme-cloning may not suit. Thus, Fire(d)Cloning propose a second type of cloning: clonings requiring a single enzyme to digest both insert and backbone (in this case, the use of additional phosphatase is required). 
 
 After asking if you need to remove a fragment before adding the insert to the vector, Fire(d)Cloning will display the available enzymes for this type of cloning (a `set()` output means that no enzyme is available).
 
-#Perform your cloning!
+# Perform your cloning!
 You can then perform one of the available clonings, after checking the buffer compatibility of the enzymes and the results of the cloning (ORFs frameshifts are not verified by Fire(d)Cloning).
 
 If you want to verify a construction obtained after a cloning, you can use DigestMayo, available [here](https://github.com/gaelfortin/lab/tree/master/DigestMayo).
