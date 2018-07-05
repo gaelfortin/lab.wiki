@@ -55,6 +55,6 @@ After asking if you need to remove a fragment before adding the insert to the ve
 # Perform your cloning!
 You can then perform one of the available clonings, after checking the buffer compatibility of the enzymes and the results of the cloning (ORFs frameshifts are not verified by Fire(d)Cloning).
 
-**Fire(d)Cloning now output all relevant information from the cloning analysis into a `report.txt` file located in the same folder than the software. This report will NOT be erased between each cloning.
+**Fire(d)Cloning now output all relevant information from the cloning analysis into a `report.txt` file located in the same folder than the software. This report will NOT be erased between each cloning.**
 
 If you want to verify a construction obtained after a cloning, you can use DigestMayo, available [here](https://github.com/gaelfortin/lab/tree/master/DigestMayo).
