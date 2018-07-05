@@ -21,7 +21,7 @@ _Sequences can be in upper or lower cases._
 Just double-click on FireCloning.exe and wait until the binaries are extracted (may take a few seconds). Then start to prepare the cloning.
 
 # Preparing the cloning: indicating relevant positions to Fire(d)Cloning
-Fire(d)Cloning requires 4 positions for each sequence. Theses positions allow the software to look and compare enzymes to clone the insert in one of the backbones tested. Depending on if you are cloning with and without removing a fragment from the backbone, the positions given vary:
+Fire(d)Cloning requires 4 positions for each sequence. Theses positions allow the software to look and compare enzymes to clone the insert in one of the backbones tested. Depending on if you are cloning with and without removing a fragment from the backbone, the positions given vary. Fire(d)Cloning will ask for each backbone if you want or not to remove a fragment from it.
 
 ## Relevant positions when removing a fragment
 In this case, you need to provide:
@@ -36,18 +36,12 @@ Scheme explaining the asked positions:
 
 
 ## Relevant positions when inserting the fragment in a backbone
-In this case, you need to provide the same 4 positions, but these positions are identical two by two:
-* Frame1 is identical to Keep2
-* Frame2 is identical to Keep1
-
-Scheme explaining the asked positions:
-
-![Cloning in insertion point](http://oi67.tinypic.com/2vw9pj9.jpg)
+In this case, you need to provide only 2 positions: frame1 and frame2.
 
 
 **You can review the positions you provided at the end of the process but will have to restart the program if one of them is false.**
 
-# Two-enzymecloning
+# Two-enzyme cloning
 After providing the asked positions, the cloning analysis begins. Fire(d)Cloning first gives you a complete analysis of restriction enzymes cutting in each sequence (insert and backbones) that can be useful in case no one-step cloning is possible. Then, for each backbone, Fire(d)Cloning outputs different information:
 
 ![Results cloning](http://oi66.tinypic.com/wtda9d.jpg)
@@ -60,5 +54,7 @@ After asking if you need to remove a fragment before adding the insert to the ve
 
 # Perform your cloning!
 You can then perform one of the available clonings, after checking the buffer compatibility of the enzymes and the results of the cloning (ORFs frameshifts are not verified by Fire(d)Cloning).
+
+**Fire(d)Cloning now output all relevant information from the cloning analysis into a `report.txt` file located in the same folder than the software. This report will NOT be erased between each cloning.
 
 If you want to verify a construction obtained after a cloning, you can use DigestMayo, available [here](https://github.com/gaelfortin/lab/tree/master/DigestMayo).
